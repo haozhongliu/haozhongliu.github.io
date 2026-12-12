@@ -82,7 +82,7 @@ export const researchModule = {
       kicker: "Current Focus",
       title: "Interests",
       content:
-        "My research explores how AI systems can support human understanding, creativity, and sensemaking. I am especially interested in the interactive design that helps people think, explore, and create more effectively and smoothly. Currently, I am working on AI-mediated Decision-making. ",
+        "My research explores how AI-mediated information and interaction shape human thinking. Currently, I am working on AI-mediated Decision-making and Intent Inference. ",
     },
   ] satisfies readonly ResearchBlock[],
 } as const;
