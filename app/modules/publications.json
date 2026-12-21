@@ -3,7 +3,7 @@
     "title": "From Observing to Directing: Exploring Human Participation in Human-Agent Deliberation for Opinion Evolution",
     "authors": ["Haozhong Liu", "X. Gu", "W. Zheng", "Y. Zheng", "W. Zhang", "W. Chen"],
     "venue": "CHI",
-    "underReview": true,
+    "accept": true,
     "venueUrl": "https://chi2027.acm.org/",
     "year": 2027,
     "description": "How do different form of participation affect the opinion changes when discussing with AI agents?",
