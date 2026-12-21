@@ -13,7 +13,7 @@
   },
   {
     "title": "BioElectro Glove: AI-Assisted Mental Health Screening via Connective-Tissue Bioelectrical Signals",
-    "description": "Participated in developing a non-invasive AI screening system for early depression risk assessment using bioelectrical signals collected from the fingers and palm. The system combines high-precision sensing with personalized decoding models to extract multidimensional physiological features and achieved an 83% identification accuracy in preliminary evaluation.",
+    "description": "Participated in developing  a non-invasive AI screening system for early depression risk assessment using bioelectrical signals collected from the fingers and palm. The system combines high-precision sensing with personalized decoding models to extract multidimensional physiological features and achieved an 83% identification accuracy in preliminary evaluation.",
     "image": "/bioelectro.png",
     "url": ""
   }
