@@ -10,7 +10,7 @@ export const aboutHighlightTerms = [
   "Zhejiang University (ZJU)",
   "University of Illinois Urbana-Champaign (UIUC)",
   "Human-Computer Interaction (HCI)",
-  "Human-Agent Collaboration",
+  "Human-AI Collaboration",
   "AI-mediated Decision-making",
   "Ge \"Tiffany\" Wang",
   "OATS Lab",
