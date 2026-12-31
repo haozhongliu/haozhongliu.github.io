@@ -140,6 +140,14 @@ export const travelMapConfig: TravelMapConfig = {
 			note: "Presented our paper accepted to UIST'26 in Detroit, MI.",
 		},
 		{
+			id: "california",
+			title: "Carlifornia",
+			x: 128,
+			y: 409,
+			imageSrc: "/mit.jpg",
+			note: "Visiting Stanford HCI Group as a student researcher.",
+		},
+		{
 			id: "guiyang",
 			title: "Guiyang",
 			x: 658,
